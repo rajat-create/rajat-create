@@ -27,7 +27,7 @@ Computer Science Engineering undergraduate focused on building full-stack web ap
 
 * **Email:** [rdmajumdar007@gmail.com](mailto:rdmajumdar007@gmail.com)
 * **GitHub:** [@rajat-create](https://github.com/rajat-create)
-* **Website:** [Rajat Kumar Majumdar]((https://rajat-portfolio-fullstack.onrender.com/))
+* **Website:** [Rajat Kumar Majumdar](https://rajat-portfolio-fullstack.onrender.com/)
 <!-- Uncomment and update once deployed / ready:
 * **Portfolio:** [rajat-portfolio-fullstack.onrender.com](https://rajat-portfolio-fullstack.onrender.com)
 * **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
