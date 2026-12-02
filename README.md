@@ -17,9 +17,10 @@ Computer Science Engineering undergraduate focused on building full-stack web ap
 ### 🚀 Featured Projects
 
 * **[rajat-portfolio-fullstack](https://github.com/rajat-create/rajat-portfolio-fullstack)** — Four-tier full-stack developer portfolio and CMS built with Python, Starlette, Uvicorn, and SQLite, featuring PBKDF2-HMAC-SHA256 admin authentication and automated testing.
-* **[Student Management System](https://github.com/rajat-create/AdbmsProject1-StuManagementSys)** — MongoDB-backed student records and analytics dashboard built with Python, PyMongo, and Streamlit supporting 25+ aggregation/CRUD queries and CSV exports.
+* **[Huffman - Streaming Compression Dashboard](https://github.com/rajat-create/huffstream)**  [Website](https://huffstream.onrender.com/)   — High-performance CLI and web-backed compression tool in C++ featuring chunked buffered streaming and SHA-256/MD5 integrity verification.
+* * **[Student Management System](https://github.com/rajat-create/AdbmsProject1-StuManagementSys)** — MongoDB-backed student records and analytics dashboard built with Python, PyMongo, and Streamlit supporting 25+ aggregation/CRUD queries and CSV exports.
 * **[Computer Vision Lab & Pipelines](https://github.com/rajat-create/ComputerVision)** — Practical implementations in Python and OpenCV covering SIFT/HOG feature extraction, Lucas-Kanade & Farneback optical flow, MediaPipe hand tracking, and Haar Cascade detection.
-* **[Huffman - Streaming Compression Dashboard](https://github.com/rajat-create/huffstream)  [Website](https://huffstream.onrender.com/)   — High-performance CLI and web-backed compression tool in C++ featuring chunked buffered streaming and SHA-256/MD5 integrity verification.
+
 
 ---
 
